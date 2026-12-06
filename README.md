@@ -1,26 +1,7 @@
-## Hey there! 👋
-
-<!--
-**BeniNobel/BeniNobel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-I'm Beni, and I'm a Computer Science Student at The University of Ottawa.
-
-At the current moment, I'm learning more about React and Next.js. I like figuring things out by building: SumIt started with what I learned in Postman's API Fundamentals program and grew into a text summarizer with its own API and tests.
-
-When I'm not doing homework, you'll probably find me exploring a new idea and seeing if I can turn it into something useful.
-
-Overall, I'm interested in web applications, APIs, and practical uses of AI.
+[![Website](https://raw.githubusercontent.com/0kzh/0kzh/master/website.svg)](https://beninobel.com/)
+&nbsp;&nbsp;
+[![LinkedIn](https://raw.githubusercontent.com/0kzh/0kzh/master/linkedin.svg)](https://www.linkedin.com/in/nobelbeni/)
+&nbsp;&nbsp;
+[![Email Beni Nobel](https://raw.githubusercontent.com/primer/octicons/main/icons/mail-24.svg)](mailto:me@beninobel.com)
 
 > “If language is not correct, then what is said is not what is meant; if what is said is not what is meant, then what ought to be done remains undone.” — Confucius
